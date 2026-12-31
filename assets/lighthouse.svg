@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Mustafa Yiğit Gökçek · AI and automation · Lighthouse at dusk">
+<defs>
+<linearGradient id="sky" x2="0.95" y2=".3"><stop stop-color="#08172d"/><stop offset=".6" stop-color="#102942"/><stop offset="1" stop-color="#176073"/></linearGradient>
+<linearGradient id="light"><stop stop-color="#ffe397" stop-opacity="0"/><stop offset="1" stop-color="#ffe397" stop-opacity=".72"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#ffd783" stop-opacity=".85"/><stop offset="1" stop-color="#ffd783" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="1200" height="300" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1200" height="300" fill="url(#sky)"/>
+<g fill="#b0fff1"><circle cx="0" cy="23" r="1.6" opacity="0.8"/><circle cx="347" cy="52" r="1" opacity="0.3"/><circle cx="694" cy="139" r="1" opacity="0.3"/><circle cx="1041" cy="96" r="1.6" opacity="0.3"/><circle cx="198" cy="111" r="1" opacity="0.8"/><circle cx="545" cy="184" r="1" opacity="0.3"/><circle cx="892" cy="127" r="1.6" opacity="0.3"/><circle cx="49" cy="128" r="1" opacity="0.3"/><circle cx="396" cy="187" r="1" opacity="0.8"/><circle cx="743" cy="116" r="1.6" opacity="0.3"/><circle cx="1090" cy="103" r="1" opacity="0.3"/><circle cx="247" cy="148" r="1" opacity="0.3"/><circle cx="594" cy="63" r="1.6" opacity="0.8"/><circle cx="941" cy="36" r="1" opacity="0.3"/><circle cx="98" cy="67" r="1" opacity="0.3"/><circle cx="445" cy="156" r="1.6" opacity="0.3"/><circle cx="792" cy="115" r="1" opacity="0.8"/><circle cx="1139" cy="132" r="1" opacity="0.3"/><circle cx="296" cy="19" r="1.6" opacity="0.3"/><circle cx="643" cy="152" r="1" opacity="0.3"/><circle cx="990" cy="155" r="1" opacity="0.8"/><circle cx="147" cy="28" r="1.6" opacity="0.3"/><circle cx="494" cy="147" r="1" opacity="0.3"/><circle cx="841" cy="136" r="1" opacity="0.3"/><circle cx="1188" cy="183" r="1.6" opacity="0.8"/><circle cx="345" cy="100" r="1" opacity="0.3"/><circle cx="692" cy="75" r="1" opacity="0.3"/><circle cx="1039" cy="108" r="1.6" opacity="0.3"/><circle cx="196" cy="11" r="1" opacity="0.8"/><circle cx="543" cy="160" r="1" opacity="0.3"/><circle cx="890" cy="179" r="1.6" opacity="0.3"/><circle cx="47" cy="68" r="1" opacity="0.3"/><circle cx="394" cy="15" r="1" opacity="0.8"/><circle cx="741" cy="20" r="1.6" opacity="0.3"/><circle cx="1088" cy="83" r="1" opacity="0.3"/><circle cx="245" cy="16" r="1" opacity="0.3"/><circle cx="592" cy="7" r="1.6" opacity="0.8"/><circle cx="939" cy="56" r="1" opacity="0.3"/><circle cx="96" cy="163" r="1" opacity="0.3"/><circle cx="443" cy="140" r="1.6" opacity="0.3"/><circle cx="790" cy="175" r="1" opacity="0.8"/><circle cx="1137" cy="80" r="1" opacity="0.3"/><circle cx="294" cy="43" r="1.6" opacity="0.3"/><circle cx="641" cy="64" r="1" opacity="0.3"/><circle cx="988" cy="143" r="1" opacity="0.8"/><circle cx="145" cy="92" r="1.6" opacity="0.3"/><circle cx="492" cy="99" r="1" opacity="0.3"/><circle cx="839" cy="164" r="1" opacity="0.3"/></g>
+<circle cx="1094" cy="66" r="32" fill="#ffdda0"/>
+<path fill="#154257" d="M655 218L799 176 850 193 929 170 1090 201 1200 142V240H655Z"/>
+<path fill="#0a2238" d="M0 268L700 230 1200 216V300H0Z"/>
+<path fill="url(#light)" d="M965 91L602 6V174L965 100Z"/>
+<circle cx="964" cy="94" r="58" fill="url(#halo)"/>
+<path fill="#07192c" d="M712 234L826 216 851 202 896 203 925 188 1000 190 1037 207 1102 218 1200 210V238Z"/>
+<path d="M936 200L950 110H978L992 200Z" fill="#ffe6b4"/>
+<path fill="#d75c44" d="M948 125H980L983 146H945ZM942 166H986L989 185H939Z"/>
+<path fill="#07192c" opacity=".42" d="M964 110H978L992 200H964Z"/>
+<path fill="#07192c" d="M941 105H987V113H941ZM942 83L964 66 986 83Z M951 82H977V106H951Z M962 57H966V75H962Z"/>
+<rect x="955" y="86" width="18" height="17" fill="#fff4b3"/>
+<path d="M0 253Q180 234 340 254T680 250T1000 250T1350 240V300H0Z" fill="#124056"/>
+<path d="M0 266Q200 257 320 272T640 270T1000 268T1300 260V300H0Z" fill="#0a2037"/>
+<path d="M650 248h61m34 8h46m137-15h79m-65 7h41m-66 9h28m12 8h29m-40 9h28m-52 11h25m132-38h72" stroke="#72ddcf" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="58" y="80" font-family="monospace" font-size="22" letter-spacing="4" fill="#74e8d5">@mygkck</text>
+<text x="55" y="150" font-size="55" font-weight="700" fill="#f8fafc">Mustafa Yiğit Gökçek</text>
+<text x="58" y="198" font-size="26" fill="#cee2f4">Computer teacher  ·  AI &amp; automation</text></g></g></svg>
